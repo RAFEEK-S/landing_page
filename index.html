@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="section-header">
+      <nav class="section-nav">
+        <h1 class="heading1">New Website</h1>
+        <ul id="header-list" class="header-lists">
+          <li><a href="">About</a></li>
+          <li><a href="#images">Contact</a></li>
+          <li><a href="">Policy</a></li>
+          <li><a href="">Gallery</a></li>
+        </ul>
+        <div class="nav-icons" id="header-bar">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <section id="images">
+      <div class="three-img">
+        <div class="image-list" id="image-lists">
+          <img class="active slider-item" src="./img1.jpg" alt="#img1" />
+          <img class="slider-item" src="./img2.jpg" alt="#img2" />
+          <img class="slider-item" src="./img3.jpg" alt="#img3" />
+        </div>
+        <div class="arrows">
+          <span class="arrow-right" id="left-slide">
+            <i class="fa-solid fa-angle-right"></i>
+          </span>
+          <span class="arrow-left" id="right-slide">
+            <i class="fa-solid fa-angle-left"></i>
+          </span>
+        </div>
+        <div class="ball-list">
+            <div class="ball-items"></div>
+            <div class="ball-items"></div>
+            <div class="ball-items"></div>
+        </div>
+      </div>
+    </section>
+    <script src="../script.js"></script>
+  </body>
+</html>
